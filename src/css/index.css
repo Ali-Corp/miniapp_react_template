@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.mt-safe {
+  margin-top: var(--safe-area-inset-top, 47px);
+}
+
+.mb-safe {
+  margin-bottom: var(--safe-area-inset-bottom, 32px);
+}
+
+.ml-safe {
+  margin-left: var(--safe-area-inset-left, 0px);
+}
+
+.mr-safe {
+  margin-right: var(--safe-area-inset-right, 0px);
+}
